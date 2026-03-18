@@ -1,0 +1,1 @@
+ALTER TABLE public.courses ADD COLUMN purchase_url text DEFAULT NULL;

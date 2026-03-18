@@ -1,0 +1,1 @@
+ALTER TABLE public.lessons ADD COLUMN thumbnail_url text;

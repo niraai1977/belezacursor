@@ -1,0 +1,306 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   BeautyStream Design System
+   Netflix-style theme with Red accents
+   ============================================ */
+
+/* Login Component Variables - Netflix dark theme */
+:root {
+  --color-bg: #141414;
+  --color-surface: #1a1a1a;
+  --color-muted-surface: #222222;
+  --color-border-login: #333333;
+  --color-text-secondary: #808080;
+  --color-text-primary: #e5e5e5;
+  --color-heading: #ffffff;
+  --color-text-primary-rgb: 229, 229, 229;
+  --color-bg-2: #e5e5e5;
+  --color-accent-red: #e50914;
+  --color-accent-red-hover: #c11119;
+}
+
+@layer base {
+  :root {
+    /* Light Mode */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+
+    --card: 210 20% 98%;
+    --card-foreground: 0 0% 9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    /* Netflix Red Primary */
+    --primary: 357 93% 47%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 13% 33%;
+
+    --muted: 210 20% 98%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 48 100% 96%;
+    --accent-foreground: 28 82% 31%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 220 14% 91%;
+    --input: 220 14% 91%;
+    --ring: 357 93% 47%;
+
+    --radius: 0.25rem;
+
+    /* Chart Colors */
+    --chart-1: 357 93% 47%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 49%;
+    --chart-5: 27 87% 67%;
+
+    /* Surface Layers */
+    --surface-1: 0 0% 100%;
+    --surface-2: 210 20% 98%;
+    --surface-3: 220 14% 96%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.06);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -2px hsl(0 0% 0% / 0.05);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.1), 0 10px 10px -5px hsl(0 0% 0% / 0.04);
+
+    /* Sidebar */
+    --sidebar-background: 210 20% 98%;
+    --sidebar-foreground: 0 0% 0%;
+    --sidebar-primary: 357 93% 47%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 48 100% 96%;
+    --sidebar-accent-foreground: 28 82% 31%;
+    --sidebar-border: 220 14% 91%;
+    --sidebar-ring: 357 93% 47%;
+  }
+
+  .dark {
+    /* Dark Mode - Netflix Style */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Netflix Red Primary */
+    --primary: 357 93% 47%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 17%;
+    --secondary-foreground: 0 0% 64%;
+
+    --muted: 0 0% 17%;
+    --muted-foreground: 0 0% 64%;
+
+    --accent: 357 93% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 357 93% 47%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 5%;
+
+    --info: 199 89% 55%;
+    --info-foreground: 0 0% 5%;
+
+    --border: 0 0% 25%;
+    --input: 0 0% 25%;
+    --ring: 357 93% 47%;
+
+    /* Chart Colors - Dark */
+    --chart-1: 357 93% 52%;
+    --chart-2: 173 58% 45%;
+    --chart-3: 197 37% 40%;
+    --chart-4: 43 74% 55%;
+    --chart-5: 27 87% 67%;
+
+    /* Netflix Red Palette */
+    --netflix-red: 357 93% 47%;
+    --netflix-red-hover: 357 85% 45%;
+    --netflix-red-light: 357 85% 60%;
+
+    /* Surface Layers - Netflix Dark */
+    --surface-1: 0 0% 10%;
+    --surface-2: 0 0% 13%;
+    --surface-3: 0 0% 16%;
+
+    /* Shadows - Dark Mode */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.4);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.5), 0 2px 4px -2px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.6), 0 4px 6px -4px hsl(0 0% 0% / 0.5);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.5), 0 10px 10px -5px hsl(0 0% 0% / 0.4);
+    --shadow-card: 0 0 20px 5px hsl(0 0% 0% / 0.6);
+
+    /* Sidebar - Dark */
+    --sidebar-background: 0 0% 6%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 357 93% 47%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 357 93% 47%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/40;
+  }
+
+  /* Selection */
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@layer utilities {
+  /* Netflix Red Gradient Text */
+  .text-gradient-netflix {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(357 93% 47%) 0%, hsl(20 90% 45%) 100%);
+  }
+
+  /* Glass effect */
+  .glass {
+    @apply bg-background/80 backdrop-blur-xl;
+  }
+
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50;
+  }
+
+  /* Glow effects */
+  .glow-red {
+    box-shadow: 0 0 20px hsl(357 93% 47% / 0.4);
+  }
+
+  /* Netflix-style card hover */
+  .card-hover {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  .card-hover:hover {
+    @apply scale-110;
+    box-shadow: 0 10px 40px -10px hsl(0 0% 0% / 0.8);
+  }
+
+  /* Netflix content row */
+  .content-row {
+    @apply flex gap-2 overflow-x-auto pb-4 -mx-4 px-4 scrollbar-hide;
+  }
+
+  /* Netflix card style */
+  .netflix-card {
+    @apply relative flex-shrink-0 rounded-md overflow-hidden cursor-pointer transition-all duration-300;
+    @apply hover:scale-110 hover:z-10;
+  }
+
+  .netflix-card:hover {
+    box-shadow: 0 0 25px 5px hsl(0 0% 0% / 0.7);
+  }
+
+  /* Top 10 badge */
+  .top-10-badge {
+    @apply absolute top-2 left-2 bg-destructive text-white text-xs font-bold px-2 py-0.5 rounded;
+  }
+
+  /* Smooth transitions */
+  .transition-theme {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  }
+
+  /* Hide scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 0%,
+    hsl(var(--muted-foreground) / 0.1) 50%,
+    hsl(var(--muted)) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
